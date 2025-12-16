@@ -1,0 +1,112 @@
+/* Reset e estilos globais */
+*, *::before, *::after {
+    box-sizing: border-box;
+}    
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+body {
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+/* Layout principal */
+main {
+    flex: 1;
+    padding-bottom: 60px;;
+}
+
+.tudo {
+    max-width: 1000px;
+    width: 100%;
+    background-color: whitesmoke;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+#topo {
+    background-color:blueviolet;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Conteúdo */
+.conteudo {
+    padding: 40px;
+    text-align: center;
+}
+
+.conteudo img {
+    margin-bottom: 20px;
+    width: 30%;
+}
+
+.texto-bom {
+    color: #070000;
+}
+
+/* Botões */
+.botoes {
+    padding: 50px;
+    text-align: center;
+}
+
+#meuBotao {
+    padding: 20px;
+    background:cornflowerblue;
+    color: white;
+    border: #070000 2px solid;
+    cursor: pointer;
+}
+
+#meuBotao:focus {
+    outline: 2px solid blue;
+    outline-offset: 2px;
+}
+
+/* Rodapé */
+#rodape {
+    background: blueviolet;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Responsividade para dispositivos menores que 1024px */
+@media (max-width: 1023px) {
+    .tudo {
+        padding: 0 8px;
+    }
+
+    #topo {
+        padding: 15px;
+    }
+
+    .conteudo {
+        padding: 20px;
+    }
+
+    .botoes {
+        padding: 30px;
+    }
+
+    #meuBotao {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
